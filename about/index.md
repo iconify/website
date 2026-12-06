@@ -35,9 +35,9 @@ Themes designed for such software are expected to work with third party plugins,
 
 Iconify solves that by:
 
--   Offering a huge choice of icon sets and icons.
--   Making it easy to add custom icons or icon sets. Tools used for importing and processing icons are open source.
--   Making icon data easily available, so you can use it with your own tools and icon components.
+- Offering a huge choice of icon sets and icons.
+- Making it easy to add custom icons or icon sets. Tools used for importing and processing icons are open source.
+- Making icon data easily available, so you can use it with your own tools and icon components.
 
 ## Open source
 
@@ -48,8 +48,10 @@ Iconify is open source.
 Iconify is not monetised.
 
 Originally, the plan was to eventually offer premium icon sets that would pay for servers and development.
+
 In mid 2022 that plan changed, thanks to people showing interest in sponsoring open source development.
-The new plan is to open source everything and rely on sponsors to finance development.
+The new plan is to rely on sponsors to finance development.
+
 Current, sponsorship level is nowhere near enough, but every bit helps and gives hope for the future of the project.
 
 If you are using Iconify in your projects, [please consider sponsoring Iconify development](/sponsors/index.md).
